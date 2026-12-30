@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vuyanimutsingo69-sudo.github.io/vusto-offxial-site/sitemap.xml
